@@ -286,7 +286,7 @@ function getLegalMovesForPiece(board, piece, gameState) {
                 // squares between e and h must be empty: f and g
                 if (isEmpty(board, f) && isEmpty(board, g)) {
                     // squares f and g must not be attacked
-                    if (!isSquareAttacked(board, g, color === 'WHITE'? 'BLACK' : 'WHITE')) {
+                    if (!isSquareAttacked(board, f, color === 'WHITE'? 'BLACK' : 'WHITE') &&!isSquareAttacked(board, g, color === 'WHITE'? 'BLACK' : 'WHITE')) {
                         legal.push(g);
                     }
                 }
